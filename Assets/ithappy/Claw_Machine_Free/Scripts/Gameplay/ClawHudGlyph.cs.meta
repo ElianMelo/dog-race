@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 7a9f7e49061a5e049a5eb94e98208f39
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 409820
+  packageName: Claw Machine Free
+  packageVersion: 1.0
+  assetPath: Assets/ithappy/Claw_Machine_Free/Scripts/Gameplay/ClawHudGlyph.cs
+  uploadId: 1054026

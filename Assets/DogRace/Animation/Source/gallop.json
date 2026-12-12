@@ -1,0 +1,837 @@
+{
+ "_doc": "Semantic gait definition shared by Tools/Blender/preview_gait.py and Assets/DogRace/Editor/GaitClipBaker.cs. Angles in degrees, offsets in metres. pitch+: forward->up / down->forward (limb swings forward, nose up). roll+: up->left (lean left). yaw+: forward->left. Each term is [curve, phaseOffset, scale] = scale * curve(phase - phaseOffset). abs:true means the pitch is relative to the ground, not to the parent bone. Curves are cyclic Catmull-Rom over phase [0,1). Phase 0 = extended flight, 0.5 = gathered flight (rotary gallop, left lead).",
+ "period": 0.2857,
+ "curves": {
+  "one": [
+   [
+    0,
+    1
+   ]
+  ],
+  "flex": [
+   [
+    0.0,
+    -1.0
+   ],
+   [
+    0.12,
+    -0.6
+   ],
+   [
+    0.28,
+    0.35
+   ],
+   [
+    0.46,
+    1.0
+   ],
+   [
+    0.58,
+    0.85
+   ],
+   [
+    0.7,
+    0.1
+   ],
+   [
+    0.86,
+    -0.85
+   ]
+  ],
+  "bodyPitch": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.22,
+    -5.0
+   ],
+   [
+    0.45,
+    0.5
+   ],
+   [
+    0.72,
+    6.0
+   ],
+   [
+    0.9,
+    2.0
+   ]
+  ],
+  "bob": [
+   [
+    0.0,
+    0.018
+   ],
+   [
+    0.2,
+    -0.03
+   ],
+   [
+    0.46,
+    0.045
+   ],
+   [
+    0.7,
+    -0.02
+   ],
+   [
+    0.88,
+    0.006
+   ]
+  ],
+  "surge": [
+   [
+    0.0,
+    0.012
+   ],
+   [
+    0.25,
+    -0.01
+   ],
+   [
+    0.5,
+    -0.012
+   ],
+   [
+    0.75,
+    0.01
+   ]
+  ],
+  "frontSwing": [
+   [
+    0.0,
+    26
+   ],
+   [
+    0.1,
+    2
+   ],
+   [
+    0.2,
+    -28
+   ],
+   [
+    0.3,
+    -44
+   ],
+   [
+    0.42,
+    -46
+   ],
+   [
+    0.55,
+    -26
+   ],
+   [
+    0.68,
+    12
+   ],
+   [
+    0.8,
+    56
+   ],
+   [
+    0.9,
+    44
+   ]
+  ],
+  "frontElbow": [
+   [
+    0.0,
+    0
+   ],
+   [
+    0.12,
+    2
+   ],
+   [
+    0.24,
+    6
+   ],
+   [
+    0.34,
+    -12
+   ],
+   [
+    0.5,
+    -20
+   ],
+   [
+    0.66,
+    0
+   ],
+   [
+    0.8,
+    8
+   ],
+   [
+    0.92,
+    4
+   ]
+  ],
+  "frontForearm": [
+   [
+    0.0,
+    6
+   ],
+   [
+    0.12,
+    0
+   ],
+   [
+    0.22,
+    -6
+   ],
+   [
+    0.32,
+    -22
+   ],
+   [
+    0.48,
+    -26
+   ],
+   [
+    0.62,
+    12
+   ],
+   [
+    0.78,
+    28
+   ],
+   [
+    0.9,
+    14
+   ]
+  ],
+  "frontCarpus": [
+   [
+    0.0,
+    0
+   ],
+   [
+    0.1,
+    14
+   ],
+   [
+    0.2,
+    20
+   ],
+   [
+    0.27,
+    -26
+   ],
+   [
+    0.36,
+    -58
+   ],
+   [
+    0.5,
+    -62
+   ],
+   [
+    0.64,
+    -48
+   ],
+   [
+    0.78,
+    0
+   ],
+   [
+    0.9,
+    6
+   ]
+  ],
+  "frontToe": [
+   [
+    0.0,
+    0
+   ],
+   [
+    0.12,
+    6
+   ],
+   [
+    0.22,
+    20
+   ],
+   [
+    0.36,
+    -20
+   ],
+   [
+    0.6,
+    -10
+   ],
+   [
+    0.82,
+    4
+   ]
+  ],
+  "hindSwing": [
+   [
+    0.0,
+    42
+   ],
+   [
+    0.12,
+    8
+   ],
+   [
+    0.24,
+    -36
+   ],
+   [
+    0.38,
+    -60
+   ],
+   [
+    0.5,
+    -44
+   ],
+   [
+    0.64,
+    -2
+   ],
+   [
+    0.76,
+    44
+   ],
+   [
+    0.86,
+    72
+   ],
+   [
+    0.94,
+    62
+   ]
+  ],
+  "hindStifle": [
+   [
+    0.0,
+    -8
+   ],
+   [
+    0.12,
+    -8
+   ],
+   [
+    0.24,
+    10
+   ],
+   [
+    0.38,
+    24
+   ],
+   [
+    0.52,
+    -24
+   ],
+   [
+    0.66,
+    -52
+   ],
+   [
+    0.8,
+    -54
+   ],
+   [
+    0.92,
+    -26
+   ]
+  ],
+  "hindHock": [
+   [
+    0.0,
+    -4
+   ],
+   [
+    0.12,
+    6
+   ],
+   [
+    0.24,
+    22
+   ],
+   [
+    0.38,
+    36
+   ],
+   [
+    0.52,
+    -30
+   ],
+   [
+    0.66,
+    -40
+   ],
+   [
+    0.8,
+    -26
+   ],
+   [
+    0.92,
+    -10
+   ]
+  ],
+  "hindToe": [
+   [
+    0.0,
+    0
+   ],
+   [
+    0.12,
+    8
+   ],
+   [
+    0.26,
+    30
+   ],
+   [
+    0.4,
+    20
+   ],
+   [
+    0.55,
+    -20
+   ],
+   [
+    0.75,
+    -10
+   ],
+   [
+    0.9,
+    0
+   ]
+  ],
+  "tailWave": [
+   [
+    0.0,
+    6
+   ],
+   [
+    0.25,
+    -2
+   ],
+   [
+    0.5,
+    -10
+   ],
+   [
+    0.75,
+    0
+   ]
+  ],
+  "earFlap": [
+   [
+    0.0,
+    0
+   ],
+   [
+    0.22,
+    8
+   ],
+   [
+    0.5,
+    -4
+   ],
+   [
+    0.72,
+    10
+   ]
+  ],
+  "jaw": [
+   [
+    0.0,
+    6
+   ],
+   [
+    0.25,
+    12
+   ],
+   [
+    0.5,
+    4
+   ],
+   [
+    0.75,
+    12
+   ]
+  ]
+ },
+ "channels": {
+  "DEF-spine.004": {
+   "pitch": [
+    [
+     "bodyPitch",
+     0,
+     1
+    ],
+    [
+     "flex",
+     0,
+     18
+    ]
+   ],
+   "up": [
+    [
+     "bob",
+     0,
+     1
+    ]
+   ],
+   "fwd": [
+    [
+     "surge",
+     0,
+     1
+    ]
+   ]
+  },
+  "DEF-spine.006": {
+   "pitch": [
+    [
+     "flex",
+     0.02,
+     -11
+    ]
+   ]
+  },
+  "DEF-spine.007": {
+   "pitch": [
+    [
+     "flex",
+     0.04,
+     -12
+    ]
+   ]
+  },
+  "DEF-spine.008": {
+   "pitch": [
+    [
+     "flex",
+     0.06,
+     -10
+    ]
+   ]
+  },
+  "DEF-spine.009": {
+   "pitch": [
+    [
+     "one",
+     0,
+     -14
+    ],
+    [
+     "flex",
+     0.06,
+     7
+    ],
+    [
+     "bodyPitch",
+     0.05,
+     -0.3
+    ]
+   ]
+  },
+  "DEF-spine.010": {
+   "pitch": [
+    [
+     "one",
+     0,
+     -10
+    ],
+    [
+     "flex",
+     0.08,
+     5
+    ],
+    [
+     "bodyPitch",
+     0.08,
+     -0.3
+    ]
+   ]
+  },
+  "DEF-spine.011": {
+   "abs": true,
+   "pitch": [
+    [
+     "one",
+     0,
+     -9
+    ],
+    [
+     "bob",
+     0.1,
+     -60
+    ]
+   ]
+  },
+  "DEF-jaw": {
+   "pitch": [
+    [
+     "jaw",
+     0,
+     -1
+    ]
+   ]
+  },
+  "DEF-Border-collie_ear01.L": {
+   "pitch": [
+    [
+     "one",
+     0,
+     -35
+    ],
+    [
+     "earFlap",
+     0.05,
+     -1
+    ]
+   ],
+   "roll": [
+    [
+     "one",
+     0,
+     10
+    ]
+   ]
+  },
+  "DEF-Border-collie_ear01.R": {
+   "pitch": [
+    [
+     "one",
+     0,
+     -35
+    ],
+    [
+     "earFlap",
+     0.05,
+     -1
+    ]
+   ],
+   "roll": [
+    [
+     "one",
+     0,
+     -10
+    ]
+   ]
+  },
+  "DEF-spine.003": {
+   "pitch": [
+    [
+     "one",
+     0,
+     12
+    ],
+    [
+     "flex",
+     0.05,
+     8
+    ]
+   ]
+  },
+  "DEF-spine.002": {
+   "pitch": [
+    [
+     "tailWave",
+     0.08,
+     -1
+    ],
+    [
+     "one",
+     0,
+     -4
+    ]
+   ]
+  },
+  "DEF-spine.001": {
+   "pitch": [
+    [
+     "tailWave",
+     0.16,
+     -1.4
+    ]
+   ]
+  },
+  "DEF-spine": {
+   "pitch": [
+    [
+     "tailWave",
+     0.24,
+     -1.8
+    ]
+   ]
+  },
+  "DEF-shoulder.R": {
+   "abs": true,
+   "pitch": [
+    [
+     "frontSwing",
+     0.12,
+     1
+    ]
+   ]
+  },
+  "DEF-front_thigh.R": {
+   "pitch": [
+    [
+     "frontElbow",
+     0.12,
+     1
+    ]
+   ]
+  },
+  "DEF-front_shin.R": {
+   "pitch": [
+    [
+     "frontForearm",
+     0.12,
+     1
+    ]
+   ]
+  },
+  "DEF-front_foot.R": {
+   "pitch": [
+    [
+     "frontCarpus",
+     0.12,
+     1
+    ]
+   ]
+  },
+  "DEF-front_toe.R": {
+   "pitch": [
+    [
+     "frontToe",
+     0.12,
+     1
+    ]
+   ]
+  },
+  "DEF-shoulder.L": {
+   "abs": true,
+   "pitch": [
+    [
+     "frontSwing",
+     0.21,
+     1
+    ]
+   ]
+  },
+  "DEF-front_thigh.L": {
+   "pitch": [
+    [
+     "frontElbow",
+     0.21,
+     1
+    ]
+   ]
+  },
+  "DEF-front_shin.L": {
+   "pitch": [
+    [
+     "frontForearm",
+     0.21,
+     1
+    ]
+   ]
+  },
+  "DEF-front_foot.L": {
+   "pitch": [
+    [
+     "frontCarpus",
+     0.21,
+     1
+    ]
+   ]
+  },
+  "DEF-front_toe.L": {
+   "pitch": [
+    [
+     "frontToe",
+     0.21,
+     1
+    ]
+   ]
+  },
+  "DEF-thigh.L": {
+   "abs": true,
+   "pitch": [
+    [
+     "hindSwing",
+     0.6,
+     1
+    ]
+   ]
+  },
+  "DEF-shin.L": {
+   "pitch": [
+    [
+     "hindStifle",
+     0.6,
+     1
+    ]
+   ]
+  },
+  "DEF-foot.L": {
+   "pitch": [
+    [
+     "hindHock",
+     0.6,
+     1
+    ]
+   ]
+  },
+  "DEF-toe.L": {
+   "pitch": [
+    [
+     "hindToe",
+     0.6,
+     1
+    ]
+   ]
+  },
+  "DEF-thigh.R": {
+   "abs": true,
+   "pitch": [
+    [
+     "hindSwing",
+     0.69,
+     1
+    ]
+   ]
+  },
+  "DEF-shin.R": {
+   "pitch": [
+    [
+     "hindStifle",
+     0.69,
+     1
+    ]
+   ]
+  },
+  "DEF-foot.R": {
+   "pitch": [
+    [
+     "hindHock",
+     0.69,
+     1
+    ]
+   ]
+  },
+  "DEF-toe.R": {
+   "pitch": [
+    [
+     "hindToe",
+     0.69,
+     1
+    ]
+   ]
+  }
+ }
+}

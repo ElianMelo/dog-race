@@ -1,0 +1,18 @@
+{
+ "_doc": "Shark plush in the air (jumps, jump pads): fins thrown up and flapping, legs dangling forward, tail up, head tipped back - the plush 'wheee'.",
+ "base": "shark_ride.json",
+ "period": 0.32,
+ "curves": {"flap": [[0.0, 1.0], [0.5, -1.0]]},
+ "replace": {
+  "Hips":    {"pitch": [["one", 0, -6]], "up": [["one", 0, 0.01]]},
+  "Spine":   {"pitch": [["one", 0, -6]], "roll": [["flap", 0, 2]]},
+  "Head":    {"pitch": [["one", 0, -14], ["flap", 0.2, 4]]},
+  "Dorsal":  {"roll": [["flap", 0.15, 12]]},
+  "Fin.L":   {"pitch": [["one", 0, 70], ["flap", 0, 18]], "roll": [["one", 0, -35], ["flap", 0, -15]]},
+  "Fin.R":   {"pitch": [["one", 0, 70], ["flap", 0.5, 18]], "roll": [["one", 0, 35], ["flap", 0.5, 15]]},
+  "Leg.L":   {"pitch": [["one", 0, 30], ["flap", 0.25, 10]], "roll": [["one", 0, 6]]},
+  "Leg.R":   {"pitch": [["one", 0, 30], ["flap", 0.75, 10]], "roll": [["one", 0, -6]]},
+  "Tail":    {"pitch": [["one", 0, -18]], "yaw": [["flap", 0.1, 14]]},
+  "TailTip": {"yaw": [["flap", 0.3, 22]]}
+ }
+}

@@ -1,0 +1,31 @@
+# Normalise text line endings
+* text=auto
+
+# Unity YAML assets are left to auto-detection above: some .asset files (e.g. lighting / terrain data)
+# can be binary, and forcing text on them would corrupt them.
+*.cs         text diff=csharp
+
+# Binary assets
+*.fbx   binary
+*.FBX   binary
+*.obj   binary
+*.blend binary
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.tga   binary
+*.psd   binary
+*.tif   binary
+*.tiff  binary
+*.exr   binary
+*.hdr   binary
+*.wav   binary
+*.mp3   binary
+*.ogg   binary
+*.ttf   binary
+*.otf   binary
+*.dll   binary
+*.so    binary
+*.a     binary
+*.lighting binary
+*.cubemap  binary

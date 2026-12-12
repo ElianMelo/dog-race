@@ -1,0 +1,18 @@
+{
+ "_doc": "Shark plush bracing (power slides, skids, boosts): hugs the dog's back like a racer tucked behind a fairing - pitched forward, fins clutching down and forward, legs gripping the flanks, tail streaming.",
+ "base": "shark_ride.json",
+ "period": 0.2,
+ "curves": {"shiver": [[0.0, 1.0], [0.5, -1.0]]},
+ "replace": {
+  "Hips":    {"pitch": [["one", 0, 8]], "up": [["one", 0, -0.008]]},
+  "Spine":   {"pitch": [["one", 0, 16], ["shiver", 0, 1.5]]},
+  "Head":    {"pitch": [["one", 0, 8], ["shiver", 0.1, 2]]},
+  "Dorsal":  {"pitch": [["one", 0, -14]], "roll": [["shiver", 0.2, 4]]},
+  "Fin.L":   {"pitch": [["one", 0, 10]], "roll": [["one", 0, 18], ["shiver", 0, 3]]},
+  "Fin.R":   {"pitch": [["one", 0, 10]], "roll": [["one", 0, -18], ["shiver", 0.5, 3]]},
+  "Leg.L":   {"pitch": [["one", 0, -4]], "roll": [["one", 0, -16]]},
+  "Leg.R":   {"pitch": [["one", 0, -4]], "roll": [["one", 0, 16]]},
+  "Tail":    {"pitch": [["one", 0, -4]], "yaw": [["shiver", 0.1, 6]]},
+  "TailTip": {"yaw": [["shiver", 0.2, 10]]}
+ }
+}

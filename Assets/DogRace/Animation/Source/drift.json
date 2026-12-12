@@ -1,0 +1,216 @@
+{
+ "_doc": "LEFT power-slide 'scrabble' (flat-track style): crouched, faster choppy strides, strong C-bend into the turn, outside legs braced outward, head locked on the apex, tail as counter-balance rudder. Mirror for right.",
+ "base": "gallop.json",
+ "period": 0.23,
+ "add": {
+  "DEF-spine.004": {
+   "pitch": [
+    [
+     "one",
+     0,
+     4
+    ]
+   ],
+   "up": [
+    [
+     "one",
+     0,
+     -0.035
+    ]
+   ]
+  },
+  "DEF-spine.006": {
+   "yaw": [
+    [
+     "one",
+     0,
+     8
+    ]
+   ]
+  },
+  "DEF-spine.007": {
+   "yaw": [
+    [
+     "one",
+     0,
+     9
+    ]
+   ]
+  },
+  "DEF-spine.008": {
+   "yaw": [
+    [
+     "one",
+     0,
+     9
+    ]
+   ],
+   "roll": [
+    [
+     "one",
+     0,
+     8
+    ]
+   ]
+  },
+  "DEF-spine.009": {
+   "yaw": [
+    [
+     "one",
+     0,
+     10
+    ]
+   ]
+  },
+  "DEF-spine.010": {
+   "yaw": [
+    [
+     "one",
+     0,
+     10
+    ]
+   ]
+  },
+  "DEF-spine.011": {
+   "yaw": [
+    [
+     "one",
+     0,
+     14
+    ]
+   ],
+   "roll": [
+    [
+     "one",
+     0,
+     -8
+    ]
+   ]
+  },
+  "DEF-spine.003": {
+   "yaw": [
+    [
+     "one",
+     0,
+     20
+    ]
+   ],
+   "pitch": [
+    [
+     "one",
+     0,
+     -10
+    ]
+   ]
+  },
+  "DEF-spine.002": {
+   "yaw": [
+    [
+     "one",
+     0,
+     14
+    ]
+   ]
+  },
+  "DEF-spine.001": {
+   "yaw": [
+    [
+     "one",
+     0,
+     10
+    ]
+   ]
+  },
+  "DEF-spine": {
+   "yaw": [
+    [
+     "one",
+     0,
+     6
+    ]
+   ]
+  },
+  "DEF-Border-collie_ear01.L": {
+   "pitch": [
+    [
+     "earFlap",
+     0.1,
+     -1.5
+    ]
+   ]
+  },
+  "DEF-Border-collie_ear01.R": {
+   "pitch": [
+    [
+     "earFlap",
+     0.15,
+     -1.5
+    ]
+   ]
+  },
+  "DEF-shoulder.L": {
+   "pitch": [
+    [
+     "frontSwing",
+     0.21,
+     -0.35
+    ]
+   ],
+   "roll": [
+    [
+     "one",
+     0,
+     6
+    ]
+   ]
+  },
+  "DEF-shoulder.R": {
+   "pitch": [
+    [
+     "frontSwing",
+     0.12,
+     -0.35
+    ]
+   ],
+   "roll": [
+    [
+     "one",
+     0,
+     16
+    ]
+   ]
+  },
+  "DEF-thigh.L": {
+   "pitch": [
+    [
+     "hindSwing",
+     0.6,
+     -0.35
+    ]
+   ],
+   "roll": [
+    [
+     "one",
+     0,
+     6
+    ]
+   ]
+  },
+  "DEF-thigh.R": {
+   "pitch": [
+    [
+     "hindSwing",
+     0.69,
+     -0.35
+    ]
+   ],
+   "roll": [
+    [
+     "one",
+     0,
+     18
+    ]
+   ]
+  }
+ }
+}

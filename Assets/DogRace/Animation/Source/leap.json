@@ -1,0 +1,352 @@
+{
+ "_doc": "Airborne (drift hop / ramp jump): stretched extended-flight pose with a slow paddle.",
+ "base": "gallop.json",
+ "period": 0.5,
+ "curves": {
+  "paddle": [
+   [
+    0,
+    1
+   ],
+   [
+    0.5,
+    -1
+   ]
+  ]
+ },
+ "replace": {
+  "DEF-spine.004": {
+   "pitch": [
+    [
+     "one",
+     0,
+     -4
+    ]
+   ],
+   "up": [
+    [
+     "one",
+     0,
+     0.02
+    ]
+   ],
+   "fwd": [
+    [
+     "one",
+     0,
+     0
+    ]
+   ]
+  },
+  "DEF-spine.006": {
+   "pitch": [
+    [
+     "one",
+     0,
+     5
+    ]
+   ]
+  },
+  "DEF-spine.007": {
+   "pitch": [
+    [
+     "one",
+     0,
+     5
+    ]
+   ]
+  },
+  "DEF-spine.008": {
+   "pitch": [
+    [
+     "one",
+     0,
+     3
+    ]
+   ]
+  },
+  "DEF-spine.009": {
+   "pitch": [
+    [
+     "one",
+     0,
+     -10
+    ]
+   ]
+  },
+  "DEF-spine.010": {
+   "pitch": [
+    [
+     "one",
+     0,
+     -8
+    ]
+   ]
+  },
+  "DEF-spine.011": {
+   "abs": true,
+   "pitch": [
+    [
+     "one",
+     0,
+     0
+    ],
+    [
+     "paddle",
+     0.1,
+     2
+    ]
+   ]
+  },
+  "DEF-spine.003": {
+   "pitch": [
+    [
+     "one",
+     0,
+     4
+    ]
+   ]
+  },
+  "DEF-spine.002": {
+   "pitch": [
+    [
+     "paddle",
+     0.1,
+     -5
+    ]
+   ]
+  },
+  "DEF-spine.001": {
+   "pitch": [
+    [
+     "paddle",
+     0.2,
+     -7
+    ]
+   ]
+  },
+  "DEF-spine": {
+   "pitch": [
+    [
+     "paddle",
+     0.3,
+     -9
+    ]
+   ]
+  },
+  "DEF-Border-collie_ear01.L": {
+   "pitch": [
+    [
+     "one",
+     0,
+     -45
+    ],
+    [
+     "paddle",
+     0,
+     6
+    ]
+   ]
+  },
+  "DEF-Border-collie_ear01.R": {
+   "pitch": [
+    [
+     "one",
+     0,
+     -45
+    ],
+    [
+     "paddle",
+     0.1,
+     6
+    ]
+   ]
+  },
+  "DEF-shoulder.L": {
+   "abs": true,
+   "pitch": [
+    [
+     "one",
+     0,
+     48
+    ],
+    [
+     "paddle",
+     0,
+     6
+    ]
+   ]
+  },
+  "DEF-shoulder.R": {
+   "abs": true,
+   "pitch": [
+    [
+     "one",
+     0,
+     44
+    ],
+    [
+     "paddle",
+     0.15,
+     6
+    ]
+   ]
+  },
+  "DEF-front_thigh.L": {
+   "pitch": [
+    [
+     "one",
+     0,
+     8
+    ]
+   ]
+  },
+  "DEF-front_thigh.R": {
+   "pitch": [
+    [
+     "one",
+     0,
+     8
+    ]
+   ]
+  },
+  "DEF-front_shin.L": {
+   "pitch": [
+    [
+     "one",
+     0,
+     22
+    ]
+   ]
+  },
+  "DEF-front_shin.R": {
+   "pitch": [
+    [
+     "one",
+     0,
+     22
+    ]
+   ]
+  },
+  "DEF-front_foot.L": {
+   "pitch": [
+    [
+     "one",
+     0,
+     5
+    ]
+   ]
+  },
+  "DEF-front_foot.R": {
+   "pitch": [
+    [
+     "one",
+     0,
+     5
+    ]
+   ]
+  },
+  "DEF-front_toe.L": {
+   "pitch": [
+    [
+     "one",
+     0,
+     0
+    ]
+   ]
+  },
+  "DEF-front_toe.R": {
+   "pitch": [
+    [
+     "one",
+     0,
+     0
+    ]
+   ]
+  },
+  "DEF-thigh.L": {
+   "abs": true,
+   "pitch": [
+    [
+     "one",
+     0,
+     -48
+    ],
+    [
+     "paddle",
+     0.5,
+     6
+    ]
+   ]
+  },
+  "DEF-thigh.R": {
+   "abs": true,
+   "pitch": [
+    [
+     "one",
+     0,
+     -44
+    ],
+    [
+     "paddle",
+     0.65,
+     6
+    ]
+   ]
+  },
+  "DEF-shin.L": {
+   "pitch": [
+    [
+     "one",
+     0,
+     20
+    ]
+   ]
+  },
+  "DEF-shin.R": {
+   "pitch": [
+    [
+     "one",
+     0,
+     20
+    ]
+   ]
+  },
+  "DEF-foot.L": {
+   "pitch": [
+    [
+     "one",
+     0,
+     25
+    ]
+   ]
+  },
+  "DEF-foot.R": {
+   "pitch": [
+    [
+     "one",
+     0,
+     25
+    ]
+   ]
+  },
+  "DEF-toe.L": {
+   "pitch": [
+    [
+     "one",
+     0,
+     10
+    ]
+   ]
+  },
+  "DEF-toe.R": {
+   "pitch": [
+    [
+     "one",
+     0,
+     10
+    ]
+   ]
+  }
+ }
+}

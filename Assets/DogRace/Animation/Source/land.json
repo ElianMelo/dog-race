@@ -1,0 +1,42 @@
+{
+ "_doc": "Landing absorb (like bike suspension bottoming out): all four legs flex and brace, chest drops, head dips then recovers, ears flop forward, tail flicks. Played once (~0.3 s) by the Land trigger.",
+ "base": "gallop.json",
+ "period": 0.3,
+ "curves": {
+  "absorb": [[0.0, 0.2], [0.3, 1.0], [0.65, 0.55], [0.9, 0.25]],
+  "flick": [[0.0, -1.0], [0.4, 1.0], [0.75, -0.3]]
+ },
+ "replace": {
+  "DEF-spine.004": {"pitch": [["absorb", 0, 6]], "up": [["absorb", 0, -0.075]], "fwd": [["one", 0, 0]]},
+  "DEF-spine.006": {"pitch": [["absorb", 0, -5]]},
+  "DEF-spine.007": {"pitch": [["absorb", 0, -6]]},
+  "DEF-spine.008": {"pitch": [["absorb", 0, -6]]},
+  "DEF-spine.009": {"pitch": [["one", 0, -6], ["absorb", 0.05, 8]]},
+  "DEF-spine.010": {"pitch": [["one", 0, -6], ["absorb", 0.08, 6]]},
+  "DEF-spine.011": {"abs": true, "pitch": [["one", 0, -6], ["absorb", 0.1, -10]]},
+  "DEF-spine.003": {"pitch": [["one", 0, 8], ["flick", 0, 6]]},
+  "DEF-spine.002": {"pitch": [["flick", 0.08, -8]]},
+  "DEF-spine.001": {"pitch": [["flick", 0.16, -10]]},
+  "DEF-spine": {"pitch": [["flick", 0.24, -12]]},
+  "DEF-Border-collie_ear01.L": {"pitch": [["one", 0, -25], ["absorb", 0.1, 14]]},
+  "DEF-Border-collie_ear01.R": {"pitch": [["one", 0, -25], ["absorb", 0.14, 14]]},
+  "DEF-shoulder.L": {"abs": true, "pitch": [["one", 0, 14], ["absorb", 0, 8]]},
+  "DEF-shoulder.R": {"abs": true, "pitch": [["one", 0, 10], ["absorb", 0, 8]]},
+  "DEF-front_thigh.L": {"pitch": [["absorb", 0, -12]]},
+  "DEF-front_thigh.R": {"pitch": [["absorb", 0, -12]]},
+  "DEF-front_shin.L": {"pitch": [["absorb", 0, -10]]},
+  "DEF-front_shin.R": {"pitch": [["absorb", 0, -10]]},
+  "DEF-front_foot.L": {"pitch": [["absorb", 0, 22]]},
+  "DEF-front_foot.R": {"pitch": [["absorb", 0, 22]]},
+  "DEF-front_toe.L": {"pitch": [["absorb", 0, 8]]},
+  "DEF-front_toe.R": {"pitch": [["absorb", 0, 8]]},
+  "DEF-thigh.L": {"abs": true, "pitch": [["one", 0, -6], ["absorb", 0, 26]]},
+  "DEF-thigh.R": {"abs": true, "pitch": [["one", 0, -10], ["absorb", 0, 26]]},
+  "DEF-shin.L": {"pitch": [["absorb", 0, -36]]},
+  "DEF-shin.R": {"pitch": [["absorb", 0, -36]]},
+  "DEF-foot.L": {"pitch": [["absorb", 0, 32]]},
+  "DEF-foot.R": {"pitch": [["absorb", 0, 32]]},
+  "DEF-toe.L": {"pitch": [["absorb", 0, 6]]},
+  "DEF-toe.R": {"pitch": [["absorb", 0, 6]]}
+ }
+}

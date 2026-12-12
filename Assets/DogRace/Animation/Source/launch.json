@@ -1,0 +1,42 @@
+{
+ "_doc": "Launch / wheelie: the dog rears onto its hind legs and drives off the line (motorbike wheelie). The whole-body nose-up pitch is added procedurally about the hind paws (DogBodyDynamics); this clip does the limbs: short, fast, powerful hind strokes digging in, front legs lifted and paddling, tail low as a counterweight, head reaching forward.",
+ "base": "gallop.json",
+ "period": 0.24,
+ "curves": {
+  "pump": [[0.0, 1.0], [0.45, -1.0], [0.6, -0.6]],
+  "paddle": [[0.0, 1.0], [0.5, -1.0]]
+ },
+ "replace": {
+  "DEF-spine.004": {"pitch": [["one", 0, -6], ["pump", 0, 4]], "up": [["pump", 0.05, 0.02]], "fwd": [["pump", 0, 0.015]]},
+  "DEF-spine.006": {"pitch": [["one", 0, 3], ["pump", 0.05, -3]]},
+  "DEF-spine.007": {"pitch": [["one", 0, 4], ["pump", 0.08, -3]]},
+  "DEF-spine.008": {"pitch": [["one", 0, 4]]},
+  "DEF-spine.009": {"pitch": [["one", 0, -18]]},
+  "DEF-spine.010": {"pitch": [["one", 0, -12]]},
+  "DEF-spine.011": {"abs": true, "pitch": [["one", 0, -16], ["pump", 0.1, 2]]},
+  "DEF-spine.003": {"pitch": [["one", 0, -6]]},
+  "DEF-spine.002": {"pitch": [["one", 0, -8], ["paddle", 0.1, -4]]},
+  "DEF-spine.001": {"pitch": [["one", 0, -6], ["paddle", 0.2, -6]]},
+  "DEF-spine": {"pitch": [["paddle", 0.3, -8]]},
+  "DEF-Border-collie_ear01.L": {"pitch": [["one", 0, -50], ["paddle", 0, 5]]},
+  "DEF-Border-collie_ear01.R": {"pitch": [["one", 0, -50], ["paddle", 0.1, 5]]},
+  "DEF-shoulder.L": {"abs": true, "pitch": [["one", 0, 30], ["paddle", 0, 22]]},
+  "DEF-shoulder.R": {"abs": true, "pitch": [["one", 0, 30], ["paddle", 0.5, 22]]},
+  "DEF-front_thigh.L": {"pitch": [["one", 0, -10]]},
+  "DEF-front_thigh.R": {"pitch": [["one", 0, -10]]},
+  "DEF-front_shin.L": {"pitch": [["one", 0, 30], ["paddle", 0.1, 14]]},
+  "DEF-front_shin.R": {"pitch": [["one", 0, 30], ["paddle", 0.6, 14]]},
+  "DEF-front_foot.L": {"pitch": [["one", 0, -40], ["paddle", 0.15, -15]]},
+  "DEF-front_foot.R": {"pitch": [["one", 0, -40], ["paddle", 0.65, -15]]},
+  "DEF-front_toe.L": {"pitch": [["one", 0, -10]]},
+  "DEF-front_toe.R": {"pitch": [["one", 0, -10]]},
+  "DEF-thigh.L": {"abs": true, "pitch": [["one", 0, 8], ["pump", 0, 34]]},
+  "DEF-thigh.R": {"abs": true, "pitch": [["one", 0, 8], ["pump", 0.08, 34]]},
+  "DEF-shin.L": {"pitch": [["one", 0, -18], ["pump", 0.04, -22]]},
+  "DEF-shin.R": {"pitch": [["one", 0, -18], ["pump", 0.12, -22]]},
+  "DEF-foot.L": {"pitch": [["one", 0, 16], ["pump", 0.06, 24]]},
+  "DEF-foot.R": {"pitch": [["one", 0, 16], ["pump", 0.14, 24]]},
+  "DEF-toe.L": {"pitch": [["pump", 0.1, 14]]},
+  "DEF-toe.R": {"pitch": [["pump", 0.18, 14]]}
+ }
+}

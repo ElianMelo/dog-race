@@ -1,0 +1,18 @@
+{
+ "_doc": "Scrabble: the dog asked for more grip than the ground gives (understeer). Short, fast, splayed strides clawing at the dirt, body low, legs braced outward - the animal version of a bike's front tyre washing out.",
+ "base": "gallop.json",
+ "period": 0.19,
+ "add": {
+  "DEF-spine.004": {"up": [["one", 0, -0.04]], "pitch": [["one", 0, 3]]},
+  "DEF-spine.011": {"roll": [["flex", 0.1, 3]]},
+  "DEF-shoulder.L": {"pitch": [["frontSwing", 0.21, -0.45]], "roll": [["one", 0, -12]]},
+  "DEF-shoulder.R": {"pitch": [["frontSwing", 0.12, -0.45]], "roll": [["one", 0, 12]]},
+  "DEF-thigh.L": {"pitch": [["hindSwing", 0.6, -0.45]], "roll": [["one", 0, -12]]},
+  "DEF-thigh.R": {"pitch": [["hindSwing", 0.69, -0.45]], "roll": [["one", 0, 12]]},
+  "DEF-front_foot.L": {"pitch": [["frontCarpus", 0.21, -0.3]]},
+  "DEF-front_foot.R": {"pitch": [["frontCarpus", 0.12, -0.3]]},
+  "DEF-spine.003": {"pitch": [["one", 0, -8]]},
+  "DEF-Border-collie_ear01.L": {"pitch": [["one", 0, -10]]},
+  "DEF-Border-collie_ear01.R": {"pitch": [["one", 0, -10]]}
+ }
+}

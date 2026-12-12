@@ -1,0 +1,170 @@
+{
+ "_doc": "LEFT turn on the LEFT lead (inside = left). Mirror for right lead / right turn. Body C-bend into the turn, inside shoulder dips, head looks in, tail rudders outward, inside strides shorten.",
+ "base": "gallop.json",
+ "add": {
+  "DEF-spine.006": {
+   "yaw": [
+    [
+     "one",
+     0,
+     4
+    ]
+   ]
+  },
+  "DEF-spine.007": {
+   "yaw": [
+    [
+     "one",
+     0,
+     5
+    ]
+   ]
+  },
+  "DEF-spine.008": {
+   "yaw": [
+    [
+     "one",
+     0,
+     5
+    ]
+   ],
+   "roll": [
+    [
+     "one",
+     0,
+     6
+    ],
+    [
+     "flex",
+     0.2,
+     2
+    ]
+   ]
+  },
+  "DEF-spine.009": {
+   "yaw": [
+    [
+     "one",
+     0,
+     6
+    ]
+   ]
+  },
+  "DEF-spine.010": {
+   "yaw": [
+    [
+     "one",
+     0,
+     6
+    ]
+   ]
+  },
+  "DEF-spine.011": {
+   "yaw": [
+    [
+     "one",
+     0,
+     8
+    ]
+   ],
+   "roll": [
+    [
+     "one",
+     0,
+     -6
+    ]
+   ]
+  },
+  "DEF-spine.003": {
+   "yaw": [
+    [
+     "one",
+     0,
+     12
+    ]
+   ]
+  },
+  "DEF-spine.002": {
+   "yaw": [
+    [
+     "one",
+     0,
+     8
+    ]
+   ]
+  },
+  "DEF-spine.001": {
+   "yaw": [
+    [
+     "one",
+     0,
+     6
+    ]
+   ]
+  },
+  "DEF-shoulder.L": {
+   "pitch": [
+    [
+     "frontSwing",
+     0.21,
+     -0.12
+    ]
+   ],
+   "roll": [
+    [
+     "one",
+     0,
+     6
+    ]
+   ]
+  },
+  "DEF-shoulder.R": {
+   "pitch": [
+    [
+     "frontSwing",
+     0.12,
+     0.08
+    ]
+   ],
+   "roll": [
+    [
+     "one",
+     0,
+     4
+    ]
+   ]
+  },
+  "DEF-thigh.L": {
+   "pitch": [
+    [
+     "hindSwing",
+     0.6,
+     -0.1
+    ]
+   ],
+   "roll": [
+    [
+     "one",
+     0,
+     6
+    ]
+   ]
+  },
+  "DEF-thigh.R": {
+   "pitch": [
+    [
+     "hindSwing",
+     0.69,
+     0.06
+    ]
+   ],
+   "roll": [
+    [
+     "one",
+     0,
+     4
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,361 @@
+{
+ "_doc": "Hard-brake slide (the dog's 'stoppie'): front legs planted & braced forward, rump drops, paws tremble as they scrabble for grip.",
+ "base": "gallop.json",
+ "period": 0.16,
+ "curves": {
+  "trem": [
+   [
+    0,
+    1
+   ],
+   [
+    0.5,
+    -1
+   ]
+  ]
+ },
+ "replace": {
+  "DEF-spine.004": {
+   "pitch": [
+    [
+     "one",
+     0,
+     10
+    ]
+   ],
+   "up": [
+    [
+     "one",
+     0,
+     -0.07
+    ]
+   ],
+   "fwd": [
+    [
+     "one",
+     0,
+     0
+    ]
+   ]
+  },
+  "DEF-spine.006": {
+   "pitch": [
+    [
+     "one",
+     0,
+     -3
+    ]
+   ]
+  },
+  "DEF-spine.007": {
+   "pitch": [
+    [
+     "one",
+     0,
+     -3
+    ]
+   ]
+  },
+  "DEF-spine.008": {
+   "pitch": [
+    [
+     "one",
+     0,
+     -4
+    ]
+   ]
+  },
+  "DEF-spine.009": {
+   "pitch": [
+    [
+     "one",
+     0,
+     4
+    ]
+   ]
+  },
+  "DEF-spine.010": {
+   "pitch": [
+    [
+     "one",
+     0,
+     2
+    ]
+   ]
+  },
+  "DEF-spine.011": {
+   "abs": true,
+   "pitch": [
+    [
+     "one",
+     0,
+     4
+    ],
+    [
+     "trem",
+     0,
+     1
+    ]
+   ]
+  },
+  "DEF-spine.003": {
+   "pitch": [
+    [
+     "one",
+     0,
+     -12
+    ]
+   ]
+  },
+  "DEF-spine.002": {
+   "pitch": [
+    [
+     "one",
+     0,
+     -4
+    ],
+    [
+     "trem",
+     0.1,
+     -3
+    ]
+   ]
+  },
+  "DEF-spine.001": {
+   "pitch": [
+    [
+     "trem",
+     0.2,
+     -4
+    ]
+   ]
+  },
+  "DEF-spine": {
+   "pitch": [
+    [
+     "trem",
+     0.3,
+     -5
+    ]
+   ]
+  },
+  "DEF-Border-collie_ear01.L": {
+   "pitch": [
+    [
+     "one",
+     0,
+     -12
+    ]
+   ],
+   "roll": [
+    [
+     "one",
+     0,
+     10
+    ]
+   ]
+  },
+  "DEF-Border-collie_ear01.R": {
+   "pitch": [
+    [
+     "one",
+     0,
+     -12
+    ]
+   ],
+   "roll": [
+    [
+     "one",
+     0,
+     -10
+    ]
+   ]
+  },
+  "DEF-shoulder.L": {
+   "abs": true,
+   "pitch": [
+    [
+     "one",
+     0,
+     40
+    ],
+    [
+     "trem",
+     0,
+     4
+    ]
+   ]
+  },
+  "DEF-shoulder.R": {
+   "abs": true,
+   "pitch": [
+    [
+     "one",
+     0,
+     38
+    ],
+    [
+     "trem",
+     0.5,
+     4
+    ]
+   ]
+  },
+  "DEF-front_thigh.L": {
+   "pitch": [
+    [
+     "one",
+     0,
+     5
+    ]
+   ]
+  },
+  "DEF-front_thigh.R": {
+   "pitch": [
+    [
+     "one",
+     0,
+     5
+    ]
+   ]
+  },
+  "DEF-front_shin.L": {
+   "pitch": [
+    [
+     "one",
+     0,
+     10
+    ]
+   ]
+  },
+  "DEF-front_shin.R": {
+   "pitch": [
+    [
+     "one",
+     0,
+     10
+    ]
+   ]
+  },
+  "DEF-front_foot.L": {
+   "pitch": [
+    [
+     "one",
+     0,
+     25
+    ]
+   ]
+  },
+  "DEF-front_foot.R": {
+   "pitch": [
+    [
+     "one",
+     0,
+     25
+    ]
+   ]
+  },
+  "DEF-front_toe.L": {
+   "pitch": [
+    [
+     "one",
+     0,
+     10
+    ]
+   ]
+  },
+  "DEF-front_toe.R": {
+   "pitch": [
+    [
+     "one",
+     0,
+     10
+    ]
+   ]
+  },
+  "DEF-thigh.L": {
+   "abs": true,
+   "pitch": [
+    [
+     "one",
+     0,
+     38
+    ],
+    [
+     "trem",
+     0.25,
+     3
+    ]
+   ]
+  },
+  "DEF-thigh.R": {
+   "abs": true,
+   "pitch": [
+    [
+     "one",
+     0,
+     34
+    ],
+    [
+     "trem",
+     0.75,
+     3
+    ]
+   ]
+  },
+  "DEF-shin.L": {
+   "pitch": [
+    [
+     "one",
+     0,
+     -50
+    ]
+   ]
+  },
+  "DEF-shin.R": {
+   "pitch": [
+    [
+     "one",
+     0,
+     -50
+    ]
+   ]
+  },
+  "DEF-foot.L": {
+   "pitch": [
+    [
+     "one",
+     0,
+     -22
+    ]
+   ]
+  },
+  "DEF-foot.R": {
+   "pitch": [
+    [
+     "one",
+     0,
+     -22
+    ]
+   ]
+  },
+  "DEF-toe.L": {
+   "pitch": [
+    [
+     "one",
+     0,
+     15
+    ]
+   ]
+  },
+  "DEF-toe.R": {
+   "pitch": [
+    [
+     "one",
+     0,
+     15
+    ]
+   ]
+  }
+ }
+}

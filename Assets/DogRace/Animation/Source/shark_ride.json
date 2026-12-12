@@ -1,0 +1,21 @@
+{
+ "_doc": "Shark plush rider loop, synced to the gallop period. Matches the video's strapped-on plush: two bounces per stride (front + hind stance), head nods with lag, fins forward 'holding the reins', tail and dorsal fin jiggle. Bones: Root Hips Spine Head Dorsal Fin.L/R Leg.L/R Tail TailTip.",
+ "period": 0.2857,
+ "curves": {
+  "one": [[0, 1]],
+  "ride": [[0.0, 0.0], [0.22, 1.0], [0.5, 0.1], [0.72, 1.0]],
+  "sway": [[0.0, 1.0], [0.5, -1.0]]
+ },
+ "channels": {
+  "Hips":    {"pitch": [["ride", 0.05, -3]], "up": [["ride", 0.04, -0.006]]},
+  "Spine":   {"pitch": [["one", 0, 6], ["ride", 0.1, 4]], "roll": [["sway", 0.05, 2]]},
+  "Head":    {"pitch": [["one", 0, -4], ["ride", 0.18, 8]], "roll": [["sway", 0.1, 3]]},
+  "Dorsal":  {"roll": [["sway", 0.2, 8]], "pitch": [["ride", 0.25, -8]]},
+  "Fin.L":   {"pitch": [["one", 0, 38], ["ride", 0.12, 10]], "roll": [["one", 0, -12]]},
+  "Fin.R":   {"pitch": [["one", 0, 38], ["ride", 0.14, 10]], "roll": [["one", 0, 12]]},
+  "Leg.L":   {"pitch": [["one", 0, -10], ["ride", 0.15, -8]], "roll": [["one", 0, 10]]},
+  "Leg.R":   {"pitch": [["one", 0, -10], ["ride", 0.17, -8]], "roll": [["one", 0, -10]]},
+  "Tail":    {"yaw": [["sway", 0.1, 10]], "pitch": [["ride", 0.2, 6]]},
+  "TailTip": {"yaw": [["sway", 0.2, 16]]}
+ }
+}
