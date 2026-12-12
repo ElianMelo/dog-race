@@ -30,6 +30,7 @@ namespace DogRace
             [System.NonSerialized] public float delta, weightNow;
             [System.NonSerialized] public Quaternion inUpper, inLower, inToe, outUpper, outLower, outToe;
             [System.NonSerialized] public bool hasOut;
+            [System.NonSerialized] public float ratioAnim, ratioOut, sinkNow;   // debug: hip-ankle / leg length, sink allowed
         }
 
         public DogRacerController racer;
@@ -42,6 +43,10 @@ namespace DogRace
         [Tooltip("Gap kept between the lowest paw point and the ground (m).")] public float skin = 0.012f;
         [Tooltip("How fast the per-paw correction follows (1/s).")] public float footSharpness = 40f;
         [Range(0, 1)] public float toeAlign = 0.7f;
+        [Tooltip("A paw is only raised until its leg is folded to this fraction of full length (hip→ankle); past that it\n" +
+                 "may sink into the ground instead (e.g. the inside paw in a drift), rather than folding into a V.")]
+        [Range(0.3f, 1f)] public float minExtension = 0.85f;
+        [Tooltip("How far (m) a paw may sink into the ground rather than fold its leg past minExtension.")] public float sinkAllowance = 0.12f;
 
         [Header("Body")]
         [Range(0, 1)] public float slopeFollow = 0.8f;
@@ -191,11 +196,26 @@ namespace DogRace
                 {
                     // the body drop / rock already moved this paw part of the way
                     float d = leg.delta - (leg.foot.position.y - _before[System.Array.IndexOf(legs, leg)].y);
-                    if (Mathf.Abs(d) < 1e-4f) continue;
+                    float L = Vector3.Distance(leg.upper.position, leg.lower.position) + Vector3.Distance(leg.lower.position, leg.foot.position);
+                    Vector3 hipToAnkle = leg.foot.position - leg.upper.position;
+                    leg.ratioAnim = hipToAnkle.magnitude / Mathf.Max(1e-5f, L);
+                    leg.sinkNow = 0f;
+                    if (d > 0f)
+                    {
+                        // Raising a paw folds its leg. Past minExtension the leg would collapse into a V (the inside
+                        // paw in a hard lean / drift), so stop raising and let the paw sink into the ground a little
+                        // instead; only beyond sinkAllowance does the leg fold further.
+                        float raise = MaxRaise(hipToAnkle, Mathf.Min(hipToAnkle.magnitude, minExtension * L));
+                        float applied = Mathf.Min(d, Mathf.Max(raise, d - sinkAllowance * scale));
+                        leg.sinkNow = d - applied;
+                        d = applied;
+                    }
+                    if (Mathf.Abs(d) < 1e-4f) { leg.ratioOut = leg.ratioAnim; continue; }
                     Quaternion footRot = leg.foot.rotation;
                     Vector3 ankleTarget = leg.foot.position + up * d;
                     SolveTwoBone(leg.upper, leg.lower, leg.foot, ankleTarget, leg.front ? -visual.forward : visual.forward);
                     leg.foot.rotation = footRot;
+                    leg.ratioOut = Vector3.Distance(leg.upper.position, leg.foot.position) / Mathf.Max(1e-5f, L);
 
                     if (toeAlign > 0f && leg.weightNow > 0.01f && Ground(SolePoint(leg), probe, probe, out _, out var n))
                     {
@@ -210,6 +230,17 @@ namespace DogRace
                 leg.outUpper = leg.upper.localRotation; leg.outLower = leg.lower.localRotation; leg.outToe = leg.toe.localRotation;
                 leg.hasOut = true;
             }
+        }
+
+        /// <summary>Largest upward shift of the ankle that keeps it at least <paramref name="minDist"/> from the hip
+        /// (solves |v + up·r| = minDist for the first positive root; unlimited if the distance never gets that small).</summary>
+        static float MaxRaise(Vector3 hipToAnkle, float minDist)
+        {
+            float b = hipToAnkle.y;                                   // v·up (negative: ankle below hip)
+            float c = hipToAnkle.sqrMagnitude - minDist * minDist;    // ≥ 0
+            float disc = b * b - c;
+            if (disc < 0f || b >= 0f) return float.MaxValue;
+            return Mathf.Max(0f, -b - Mathf.Sqrt(disc));
         }
 
         /// <summary>Two-bone IK: rotate upper and lower so <paramref name="end"/> reaches <paramref name="target"/>,

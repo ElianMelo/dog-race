@@ -222,6 +222,8 @@ MonoBehaviour:
   skin: 0.012
   footSharpness: 40
   toeAlign: 0.7
+  minExtension: 0.85
+  sinkAllowance: 0.12
   slopeFollow: 0.8
   maxSlope: 30
   pelvisDrop: 1

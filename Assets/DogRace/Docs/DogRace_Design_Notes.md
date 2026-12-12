@@ -38,6 +38,11 @@ Retro arcade-racer layout (Need for Speed Most Wanted / Simpsons Hit & Run style
   only lasts about 0.1 s.
 * **Per-end body drop:** the front or hind end of the body lowers by exactly the reach shortfall of its
   planted legs (at most 12 cm), so legs never lock straight and the body rocks with the stride like a real gallop.
+* **No V-shaped legs in leans and drifts:** the inside paws of a hard lean sit far closer to the body than the
+  animation expects. Raising a paw folds its leg, but only until the leg is at 85 % of full length; past that,
+  the paw is allowed to sink up to 12 cm into the ground instead of the leg folding into a V. In a full
+  right drift, the inside legs now stay at about the same bend as the animation (inside front leg averages
+  90 % of its length, up from 81 %); the outside paws are unaffected.
 * **Legs:** a two-bone solve on thigh + shin to the ankle keeps the knee on its animated side; the foot keeps
   its animated angle, and the toe tilts to the ground normal while planted. The IK blends out in the air.
 * Measured over 25 s of racing: a paw on the ground in 71 % of grounded frames (35 % with the animation
