@@ -562,6 +562,17 @@ namespace DogRace.EditorTools
             body.head = B("DEF-spine.011");
             body.tailBones = new[] { B("DEF-spine.003"), B("DEF-spine.002"), B("DEF-spine.001") };
             pr.body = body;
+            var ik = root.AddComponent<DogFootIK>();
+            ik.racer = racer; ik.visual = visual;
+            DogFootIK.Leg L(string n, string u, string lo, string f, string toe, bool front) =>
+                new DogFootIK.Leg { name = n, upper = B(u), lower = B(lo), foot = B(f), toe = B(toe), front = front };
+            ik.legs = new[]
+            {
+                L("FL", "DEF-front_thigh.L", "DEF-front_shin.L", "DEF-front_foot.L", "DEF-front_toe.L", true),
+                L("FR", "DEF-front_thigh.R", "DEF-front_shin.R", "DEF-front_foot.R", "DEF-front_toe.R", true),
+                L("HL", "DEF-thigh.L", "DEF-shin.L", "DEF-foot.L", "DEF-toe.L", false),
+                L("HR", "DEF-thigh.R", "DEF-shin.R", "DEF-foot.R", "DEF-toe.R", false),
+            };
             var fx = root.AddComponent<DogFX>();
             fx.racer = racer;
             fx.paws = new[] { B("DEF-front_toe.L"), B("DEF-front_toe.R"), B("DEF-toe.L"), B("DEF-toe.R") };

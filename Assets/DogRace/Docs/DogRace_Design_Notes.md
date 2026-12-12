@@ -29,6 +29,20 @@ Retro arcade-racer layout (Need for Speed Most Wanted / Simpsons Hit & Run style
   Shark_Ride, Shark_Air (fins up), Shark_Brace (hug & tuck in slides).
 * Lead change happens at the extended-flight phase (exit time 0.92) like a real flying change.
 
+## Foot IK (`DogFootIK`, runs after the Animator and body lean, before footfall FX)
+* **Body follows the terrain:** pitches to the slope between the front and hind paws (80 %), so paws don't
+  sink into ramps, the hump or jump pads.
+* **Stance planting:** a paw whose *animated* height (in the body frame, so lean and pitch don't count) is
+  under 8 cm is pinned to the real ground, releasing smoothly by 17 cm. Swinging paws keep their animated
+  clearance over the real ground. Planted paws track the ground with no smoothing, because a gallop stance
+  only lasts about 0.1 s.
+* **Per-end body drop:** the front or hind end of the body lowers by exactly the reach shortfall of its
+  planted legs (at most 12 cm), so legs never lock straight and the body rocks with the stride like a real gallop.
+* **Legs:** a two-bone solve on thigh + shin to the ankle keeps the knee on its animated side; the foot keeps
+  its animated angle, and the toe tilts to the ground normal while planted. The IK blends out in the air.
+* Measured over 25 s of racing: a paw on the ground in 71 % of grounded frames (35 % with the animation
+  alone), each paw planted 40–44 % of the stride, and no paw sunk more than 2 cm (before: up to 15 cm into ramps).
+
 ## Rig fixes
 * Dog: tail vertex groups are offset one joint toward the body → remapped; hind-thigh weight on high
   flank verts eased onto the pelvis (stops the flank spiking at full reach).
